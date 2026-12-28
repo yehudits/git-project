@@ -2,3 +2,5 @@
 *.iml
 .vscode/
 .DS_Store
+log.log
+hosniDocFile
