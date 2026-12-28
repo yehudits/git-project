@@ -1,4 +1,6 @@
 const orders = [
   { id: "boss", drink: "הפוך קטן חזק", cups: 4 },
+  
+  { id: "software_developer", drink: "אספרסו", cups: 3 },
   // ADD YOUR ORDER ABOVE THIS LINE
 ];
